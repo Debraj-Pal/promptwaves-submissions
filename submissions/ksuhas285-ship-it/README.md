@@ -21,8 +21,8 @@
 |---|---|
 | **Repository** | [SignalDesk — GitHub](https://github.com/ksuhas285-ship-it/SignalDesk) |
 | **Live Application** | [https://signaldesk-e8cg.onrender.com/](https://signaldesk-e8cg.onrender.com/) |
-| **English Demo (3:44)** | [Watch Demo](https://drive.google.com/file/d/1oD5DfiFwybl7ULVxRlaGY8-S6ooMvDVa/view?usp=sharing) |
-| **Hinglish Demo (3:17)** | [Watch Demo](https://drive.google.com/file/d/1PfZr-AkW--iJkLjqW1pusBGCE__a-b5u/view?usp=sharing) |
+| **English Demo (3:44)** | [Watch Demo](youtube.com/watch?v=oYIIl9hXrB0&feature=youtu.be) |
+| **Hinglish Demo (3:17)** | [Watch Demo](https://www.youtube.com/watch?v=secFSfmfVXo) |
 
 **Demo details:** Both videos provide a complete walkthrough of all four workspaces. The English version includes natural AI narration and voice-synced captions, with a full 1080p walkthrough. The Hinglish version covers the same complete tour.
 
