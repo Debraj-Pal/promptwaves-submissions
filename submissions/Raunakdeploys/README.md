@@ -4,7 +4,7 @@
 
 - **Name:** Raunak Roy
 - **GitHub:** @Raunakdeploys
-- **Team:** Pulse Intraday
+- **Team:** Ctrl Freaks
 - **Teammates:** @Ishitabadiya08, @sohomb52-hue, @Prantika-Saha
 
 ## Project
