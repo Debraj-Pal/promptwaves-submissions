@@ -4,7 +4,7 @@
 - **Name:** Niladri Pal
 - **GitHub:** @RipperdocNiladri
 - **Team:** Kinetix
-- **Teammates:** @Debartha-Saha-coder, @souhardyakarmakar, @RipperdocNiladri, @Debraj-Pal
+- **Teammates:** @Rimuru0001, @Debartha-Saha-coder, @souhardyakarmakar, @RipperdocNiladri, @Debraj-Pal
 
 ## Project
 - **Repository:** https://github.com/souhardyakarmakar/EXXA
