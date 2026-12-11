@@ -36,7 +36,7 @@ The numbers on that snapshot: 285 of 294 citations verified with 10 struck; Brie
 
 ### Tech stack
 
-Plain JavaScript. index.html, app.js, ai.js, the engine modules (core.js, triage.js, redteam.js, features.js, model.js, agents.js, judge.js, portfolio.js, narrate.js, narrate.hi.js, desk.js) and two stylesheets (styles.css, theme.css) are served as static files by Cloudflare Pages. One Pages Function, functions/api/ask.js, runs server-side and calls the Gemini API for the Ask the desk tab; its key is a Pages secret, not in the repository. The dataset is one committed file, dataset.json, a 1 MB snapshot of 44 NSE companies, 495 sessions and 518 documents pulled from Yahoo Finance's public endpoints and publisher RSS feeds on 10 December 2026.
+JavaScript. index.html, app.js, ai.js, the engine modules (core.js, triage.js, redteam.js, features.js, model.js, agents.js, judge.js, portfolio.js, narrate.js, narrate.hi.js, desk.js) and two stylesheets (styles.css, theme.css) are served as static files by Cloudflare Pages. One Pages Function, functions/api/ask.js, runs server-side and calls the Gemini API for the Ask the desk tab; its key is a Pages secret, not in the repository. The dataset is one committed file, dataset.json, a 1 MB snapshot of 44 NSE companies, 495 sessions and 518 documents pulled from Yahoo Finance's public endpoints and publisher RSS feeds on 10 December 2026.
 
 ## My contribution
 
