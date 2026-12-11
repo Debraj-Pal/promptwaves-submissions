@@ -26,7 +26,7 @@ Python, FastAPI, pandas, numpy, yfinance, vanilla JavaScript, Gemini 3.5 Flash L
 
 ## My contribution
 
-I worked solo and used Claude as an AI coding assistant, which wrote most of the code at my direction. I chose the product direction and the verification-first design, decided on the data sources, the risk limits and the Gemini model, ran the test suite, regenerated the live market snapshot, committed and pushed every change, deployed and configured the service on Render, set up its API key and environment, and reviewed the results. I also directed the live testing of the deployed site (shock presets, citation checks, rate-limit behaviour, languages), the demo video and screenshots, and prepared and made the Hack2Skill and Devfolio submissions.
+I led this project solo from idea to deployment. I set the direction and the guiding rule (the LLM reads and writes, code verifies), approved the design, the data sources (NSE filings and Yahoo Finance) and the risk limits, and picked and tested the Gemini model. I used Claude (Anthropic) as an AI coding assistant to write the code from my instructions, and I disclose this in my repository README. Hands-on, I ran and reviewed the test suite, regenerated the live market data, committed and pushed every change, deployed and configured the service on Render with its API key and environment, and directed the live testing of the deployed site (shock cases, citation checks, rate limits, languages), the demo video and the screenshots. I made the Hack2Skill submission and the Devfolio project.
 
 ## What I learned
 
