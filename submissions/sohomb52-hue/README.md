@@ -4,7 +4,7 @@
 
 - **Name:** Sohom Banerjee
 - **GitHub:** @sohomb52-hue
-- **Team:** Pulse Intraday
+- **Team:** Ctrl Freaks
 - **Teammates:** @Ishitabadiya08, @Raunakdeploys, @Prantika-Saha
 
 ## Project
