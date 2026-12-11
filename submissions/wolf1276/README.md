@@ -27,7 +27,7 @@ Python, pandas, scikit-learn, yfinance, HTML, CSS, JavaScript, and Vercel. I use
 
 ## My contribution
 
-I chose to use external market data and directed the design of the research dashboard. I asked for the public demo to let judges add an item to the feed and rerun the analysis, and for the forecast and portfolio outputs to stay visible. I reviewed the release and supplied the demo video.
+I chose the external market data approach and shaped the research dashboard around how judges would use it. I defined the Judge Mode workflow: add a headline, rerun the analysis, and inspect the evidence behind the result. I also set the requirements for displaying forecast and paper portfolio outputs, reviewed the release, and supplied the demo video.
 
 ## What I learned
 
