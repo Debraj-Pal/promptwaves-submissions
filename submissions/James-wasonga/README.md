@@ -10,7 +10,7 @@
 ## Project
 
 - **Repository:** https://github.com/James-wasonga/veridrift
-- **Demo / video:** https://veridrift-gilt.vercel.app (live web app; no video)
+- **Demo / video:** https://veridrift-gilt.vercel.app (live web app) · https://www.youtube.com/watch?v=U4oZwlwnJjk (demo video)
 
 ### Problem
 
