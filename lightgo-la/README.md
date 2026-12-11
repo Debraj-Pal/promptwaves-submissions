@@ -80,7 +80,7 @@ MoiraiFlow decouples deterministic verification from probabilistic LLM reasoning
 | --- | --- |
 | **Core & UI** | Rust, `eframe` / `egui` (`egui::Painter`) |
 | **Networking** | `ureq` (pure-Rust HTTP client) |
-| **AI / LLM Providers** | OpenAI-compatible APIs, Google Gemini 4 Carbon, Anthropic Claude, Local Ollama |
+| **AI / LLM Providers** | Google Gemini 4 Carbon
 | **Market Data** | `yfinance` (Python), Yahoo Finance v8 REST API, Upstox v2 API, Offline 3-month snapshot |
 | **Testing** | Native Rust Unit Tests, Interactive Adversarial Test Toggle |
 
