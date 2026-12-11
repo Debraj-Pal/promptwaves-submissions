@@ -7,7 +7,7 @@
 - **Name:** Rohit Kumar Roy
 - **GitHub:** @kayden-vs
 - **Team:** Cloud_9
-- **Teammates:** @shrutikumari-19, @coderkrishna45, @dipti-2211,
+- **Teammates:** @shrutikumari-19, @coderkrishna45, @dipti-2211, @irfan91991
 
 ## Project
 
