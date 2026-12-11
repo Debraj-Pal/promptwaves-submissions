@@ -52,7 +52,7 @@ This was a solo entry, built with Claude Code, Anthropic's AI coding assistant, 
 - **Shipping:** the live app runs on Streamlit Community Cloud from my account. With the agent, I prepared the Hack2Skill and Devfolio submissions and the demo video.
 - **Final review:** before judging, I had the Devfolio page, demo video, repo and live app checked the way a judge would see them.
 
-**If I had built it by hand alongside Claude Code,** these are the parts I would have taken on myself:
+**In a version built by hand,** these are the parts I would take on myself:
 
 - Writing the Manipulation Guard's attack cases: the pump campaign, the fake fraud rumour and the filing with a hidden prompt injection.
 - Designing the investor-facing screens (the forecasts table, the Hindi explanations and the jargon buster) and testing them with first-time investors.
