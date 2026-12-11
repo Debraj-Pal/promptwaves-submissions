@@ -29,7 +29,7 @@ SignalMind AI is an adversarial-first, multi-agent research desk built around on
 
 ### Tech stack
 
-Python 3.12 · Streamlit · yfinance · Google News RSS (feedparser) · pydantic (typed data models) · pandas / NumPy · rapidfuzz · diskcache (LLM and data caching) · gTTS · pytest · LLMs: Groq (`openai/gpt-oss-120b`, `qwen/qwen3.8-27b`), Google Gemini (`gemini-3.5-flash`, `gemini-3.5-flash-lite`) and NVIDIA NIM (Nemotron) in an automatic fallback chain · deployed on Render · built with Claude Code and Google Antigravity as AI coding assistants.
+Python 3.13 · Streamlit · yfinance · Google News RSS (feedparser) · pydantic (typed data models) · pandas / NumPy · rapidfuzz · diskcache (LLM and data caching) · gTTS · pytest · LLMs: Groq (`openai/gpt-oss-120b`, `qwen/qwen3.8-27b`), Google Gemini (`gemini-3.5-flash`, `gemini-3.5-flash-lite`) and NVIDIA NIM (Nemotron) in an automatic fallback chain · deployed on Render · built with Claude Code and Google Antigravity as AI coding assistants.
 
 ## My contribution
 
