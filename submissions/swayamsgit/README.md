@@ -32,7 +32,7 @@ There is also a model layer behind the Ask the desk tab. A question goes to one 
 
 Data is Yahoo Finance's public chart and fundamentals endpoints for 44 NSE companies and the Nifty 50, plus the RSS feeds of Economic Times, Business Standard, Mint, The Hindu BusinessLine, CNBC-TV18, Moneycontrol and RBI releases. No key, no account, no paid tier. The committed snapshot is 44 companies, 495 sessions from 2024-12-10 to 2026-12-10, and 518 documents (398 reported results statements, 114 news items, 6 RBI releases). Every number the desk prints is computed in the browser with no model. The only model call is the Ask the desk tab, server-side and on a free tier.
 
-The numbers on that snapshot: 285 of 294 citations verified with 10 struck; Brier 0.2512 against 0.2510 for always guessing the base rate, over 15,180 out-of-sample predictions in six rolling folds; 68 of 68 planted attacks caught, 0 of 518 real documents wrongly accused, and 4 of 4 poisoned documents quarantined before analysis.
+The numbers on that snapshot: 285 of 294 citations verified with 9 struck; Brier 0.2512 against 0.2510 for always guessing the base rate, over 15,180 out-of-sample predictions in six rolling folds; 68 of 68 planted attacks caught, 0 of 518 real documents wrongly accused, and 4 of 4 poisoned documents quarantined before analysis.
 
 ### Tech stack
 
