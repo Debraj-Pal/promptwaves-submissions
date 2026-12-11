@@ -48,7 +48,16 @@ This was a solo entry, built with Claude Code, Anthropic's AI coding assistant, 
 - **Evaluation strategy:** I made the first Hack2Skill submission myself, and it scored 96.83/100. Code Quality was the weakest criterion, at 88. So I had the long functions split and a complexity limit enforced in CI, while all 87 tests kept passing and the outputs stayed the same.
 - **Testing and design:** I tested the app's features myself and chose parts of the design, deciding what a first-time investor should see and how the desk should explain itself.
 - **Data decision:** no dataset was shared, so I decided to submit on the synthetic market and say so openly.
+- **Rules and deadlines:** I read the handbook and followed the organisers' updates. I caught that the schedule and the portal gave different deadlines, checked that the best Hack2Skill score counts and when manual review started, and confirmed that no dataset would be shared before we finalised.
 - **Shipping:** the live app runs on Streamlit Community Cloud from my account. With the agent, I prepared the Hack2Skill and Devfolio submissions and the demo video.
+- **Final review:** before judging, I had the Devfolio page, demo video, repo and live app checked the way a judge would see them.
+
+**If I had built it by hand alongside Claude Code,** these are the parts I would have taken on myself:
+
+- Writing the Manipulation Guard's attack cases: the pump campaign, the fake fraud rumour and the filing with a hidden prompt injection.
+- Designing the investor-facing screens (the forecasts table, the Hindi explanations and the jargon buster) and testing them with first-time investors.
+- Checking the forecasts: the walk-forward calibration and the Brier scores on the sealed weeks.
+- Writing the README and the risk disclosures.
 
 ## What I learned
 
