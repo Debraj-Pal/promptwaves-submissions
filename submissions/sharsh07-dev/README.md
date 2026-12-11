@@ -72,7 +72,7 @@ Existing AI tools often lack source-level verification, adversarial misinformati
 
 ## My contribution
 I personally architected and built ARTHIQ end-to-end, including its React PWA, Node.js APIs, FastAPI/LangGraph agents, and Neon PostgreSQL database. I integrated financial data sources, developed the Bull-Bear-Quant debate and Consensus Judge, implemented the walk-forward forecasting model, and added evidence-based citations, hallucination checks, portfolio risk limits, security safeguards, and multilingual accessibility..
--->
+
 ## What I learned
 
 Building ARTHIQ taught me how to combine financial data, AI agents, forecasting models, and risk controls into one system. Evidence-based analysis, multi-agent debate, and deterministic validation worked well, while data delays, inconsistent model outputs, and integration complexity were challenging. Next, I would improve forecast validation with more historical market data, expand testing across market conditions, and strengthen production monitoring.
