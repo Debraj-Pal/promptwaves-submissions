@@ -10,7 +10,7 @@
 ## Project
 
 - **Repository:** https://github.com/GargRakshit08/epidoxa
-- **Demo / video:** https://gargrakshit08.github.io/epidoxa/
+- **Demo / video:** [Live App Demo](https://gargrakshit08.github.io/epidoxa/) · [YouTube Video Walkthrough](https://youtu.be/GvAoAZlPDjk)
 
 ![EPIDOXA 36-Week Forecast Graph & 3 Debating AI Agents](assets/01_desktop_baseline.png)
 
